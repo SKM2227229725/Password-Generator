@@ -21,7 +21,6 @@ It uses Python’s built-in libraries to randomly combine characters and create 
   - Numbers
   - Special characters
 - Fast and lightweight
-- Beginner-friendly Python project
 
 ---
 
@@ -36,6 +35,4 @@ It uses Python’s built-in libraries to randomly combine characters and create 
 
 ---
 
-## 📂 Project Structure
 
-# Password-Generator

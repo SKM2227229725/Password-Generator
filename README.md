@@ -27,9 +27,10 @@ It uses Python’s built-in libraries to randomly combine characters and create 
 ## 🛠️ Tech Stack
 
 - **Language:** Python  
-- **Libraries:** `random`, `string`
+- **Libraries:** `random`   , `string`
 
-- Password-Generator/
+- Password-Generator
+- /
 ├── password_generator.py
 └── README.md
 
